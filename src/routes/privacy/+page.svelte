@@ -19,7 +19,7 @@
 			<h2 class="card-title">Controller</h2>
 			<address>
 				Gerhard Wohlgemuth<br />
-				Ringstraße 22, 63322 Rödermark, Germany<br />
+				Postal address: see the <a href="https://gwohl.de/impressum">legal notice</a><br />
 				<a href="mailto:gerhard.wohlgemuth@proton.me">gerhard.wohlgemuth@proton.me</a>
 			</address>
 		</section>
