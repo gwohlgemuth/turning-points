@@ -1,10 +1,23 @@
 # Turning Points
 
-A local chess analysis app that finds the **up to three moments in a game where the evaluation changed the most**, so you can study the critical decisions of your own games — inspired by the training method in [this video](https://www.youtube.com/watch?v=shma5hsckww&t=830s): find the turning points, think about those positions yourself first, and only then check the engine.
+**Learn from your own chess games: find the up to three moments where the game turned, think about them yourself, then check the engine.**
 
-- Frontend: SvelteKit + Svelte 5 (runes)
-- Engine: a local [Stockfish](https://stockfishchess.org/) binary, driven over UCI from the SvelteKit server (or Stockfish WASM in the browser version)
-- PGN parsing: [chess.js](https://github.com/jhlywa/chess.js)
+▶ **[Open the app](https://turning-points.gwohl.de)** · **[Try the demo](https://turning-points.gwohl.de/?demo)** (famous games, already analyzed)
+
+Free, open source, nothing to install. Runs in your browser and works offline once installed as an app.
+
+<!-- TODO: screenshot or short GIF of the turning points of a game -->
+
+Engines flag dozens of inaccuracies per game, and most of them don't matter. Turning Points shows only the few moves that really changed the outcome, so you study the decisions that cost or won you the game. It is inspired by the training method in [this video](https://www.youtube.com/watch?v=shma5hsckww&t=830s): find the turning points, think about those positions yourself first, and only then check the engine.
+
+In the app:
+
+1. Load your games by Lichess username, or paste a PGN.
+2. Stockfish finds the up to three turning points of each game.
+3. Look at the position before each turning point and decide what you would play, before you reveal the engine's move.
+4. Review those positions again later, so the lessons stick.
+
+Your games stay in your browser. There is no account and no server. Two devices sync with a file you send yourself.
 
 ## How it works
 
@@ -15,7 +28,13 @@ A local chess analysis app that finds the **up to three moments in a game where 
 
 Results stream to the browser position by position, so turning points appear while the analysis is still running.
 
-## Setup
+## Running it locally
+
+Besides the browser version there is a local app that uses a native Stockfish binary: stronger and faster, and games are saved to a folder.
+
+- Frontend: SvelteKit + Svelte 5 (runes)
+- Engine: a local [Stockfish](https://stockfishchess.org/) binary, driven over UCI from the SvelteKit server (or Stockfish WASM in the browser version)
+- PGN parsing: [chess.js](https://github.com/jhlywa/chess.js)
 
 Install Stockfish, e.g.:
 
