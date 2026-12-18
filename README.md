@@ -6,7 +6,7 @@
 
 Free, open source, nothing to install. Runs in your browser and works offline once installed as an app.
 
-<!-- TODO: screenshot or short GIF of the turning points of a game -->
+[![The demo with the Immortal Game: three turning points, the move still hidden until you have thought about it](docs/demo.png)](https://turning-points.gwohl.de/?demo)
 
 Engines flag dozens of inaccuracies per game, and most of them don't matter. Turning Points shows only the few moves that really changed the outcome, so you study the decisions that cost or won you the game. It is inspired by the training method in [this video](https://www.youtube.com/watch?v=shma5hsckww&t=830s): find the turning points, think about those positions yourself first, and only then check the engine.
 
@@ -16,6 +16,8 @@ In the app:
 2. Stockfish finds the up to three turning points of each game.
 3. Look at the position before each turning point and decide what you would play, before you reveal the engine's move.
 4. Review those positions again later, so the lessons stick.
+
+Short on time? Click _Reveal all_ to see at once where the game went wrong.
 
 Your games stay in your browser. There is no account and no server. Two devices sync with a file you send yourself.
 
